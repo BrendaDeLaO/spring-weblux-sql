@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS product (
+    id SERIAL PRIMARY KEY NOT NULL UNIQUE,
+    name VARCHAR(100) NOT NULL,
+    brand VARCHAR(100) NOT NULL,
+    amount INTEGER NOT NULL,
+    color VARCHAR(100) NOT NULL,
+    category VARCHAR(100) NOT NULL,
+    price INTEGER NOT NULL,
+    state CHAR(1) NOT NULL
+);
